@@ -1,0 +1,2 @@
+# idea_sql_log_format
+自动将idea控制台中输出的SQL日志拼接好参数
